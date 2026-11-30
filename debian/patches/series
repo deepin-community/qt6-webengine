@@ -37,3 +37,43 @@ libyuv-adapt-to-loong64.patch
 
 # don't turn gperf's fallthrough marker into an attribute with gperf 3.2
 gperf_fallthrough.patch
+
+# CVE batch: Chrome 156 (qt6-webengine chromium 122) 2026-02
+CVE-2026-106258_uninitialized-resource-in-angle.patch
+CVE-2026-106214_information-leak-in-proxy.patch
+CVE-2026-106243_incomplete-cleanup-in-proxy-auth.patch
+CVE-2026-106376_uninitialized-resource-in-angle.patch
+CVE-2026-102326_type-confusion-in-v8.patch
+CVE-2026-102299_type-confusion-in-v8.patch
+CVE-2026-102306_use-after-free-in-bluetooth.patch
+CVE-2026-102301_out-of-bounds-write-in-gpu.patch
+CVE-2026-113285_memory-corruption-in-angle.patch
+CVE-2026-113293_use-after-free-in-angle.patch
+CVE-2026-102323_type-confusion-in-v8.patch
+CVE-2026-113334_improper-input-validation-in-angle.patch
+CVE-2026-103623_use-after-free-in-mediastream.patch
+CVE-2026-103627_information-leak-in-svg.patch
+CVE-2026-106278_use-after-free-in-select.patch
+CVE-2026-106257_use-after-free-in-html.patch
+CVE-2026-106184_uninitialized-resource-in-media.patch
+CVE-2026-106190_use-after-free-in-media.patch
+CVE-2026-106318_use-after-free-in-media.patch
+CVE-2026-106346_improper-state-validation-in-devtools.patch
+CVE-2026-106358_use-after-free-in-navigation.patch
+CVE-2026-106383_use-after-free-in-media.patch
+CVE-2026-106423_use-after-free-in-media.patch
+CVE-2026-106204_use-after-free-in-pdf.patch
+CVE-2026-106347_use-after-free-in-track-1-2.patch
+CVE-2026-113093_memory-corruption-in-displaylocking.patch
+CVE-2026-113252_improper-input-validation-in-angle.patch
+CVE-2026-113280_memory-corruption-in-paint.patch
+CVE-2026-113012_improper-input-validation-in-gpu.patch
+CVE-2026-113072_memory-corruption-in-css.patch
+CVE-2026-113309_out-of-bounds-read-in-media.patch
+CVE-2026-113161_use-after-free-in-webrtc.patch
+CVE-2026-113154_memory-corruption-in-canvas.patch
+CVE-2026-103625_type-confusion-in-v8.patch
+CVE-2026-113192_memory-corruption-in-v8.patch
+CVE-2026-113317_memory-corruption-in-accessibility.patch
+CVE-2026-102321_type-confusion-in-v8.patch
+CVE-2026-113095_out-of-bounds-read-in-focus.patch
