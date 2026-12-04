@@ -80,6 +80,8 @@ patch_loong64:
 	else \
 		echo "arch patches: applying support-loong64.patch"; \
 		patch -p1 < debian/patches/support-loong64.patch && \
+		echo "arch patches: applying loong64-release-fixes.patch"; \
+		patch -p1 < debian/patches/loong64-release-fixes.patch && \
 		echo "arch patches: loong64 done" && echo loong64 > $(STAMP); \
 	fi
 
@@ -106,6 +108,7 @@ override_dh_auto_clean:
 		s=$$(cat $(STAMP)); \
 		echo "reverting arch patches for $$s"; \
 		if [ "$$s" = "sw64" ]; then patch -R -p1 < debian/patches/support-sw64.patch; fi; \
+		if [ "$$s" = "loong64" ]; then patch -R -p1 < debian/patches/loong64-release-fixes.patch; fi; \
 		if [ "$$s" = "loong64" ] || [ "$$s" = "sw64" ]; then patch -R -p1 < debian/patches/support-loong64.patch; fi; \
 		rm -f $(STAMP); \
 	fi
