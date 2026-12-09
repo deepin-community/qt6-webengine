@@ -1,3 +1,10 @@
+qt6-webengine (6.8.0-0deepin47) unstable; urgency=medium
+
+  * Add CVE-2026-106255 CVE-2026-113271 CVE-2026-102318 and 7 more
+    security patches.
+
+ -- zhanghongyuan <zhanghongyuan@uniontech.com>  Wed, 09 Dec 2026 17:37:55 +0800
+
 qt6-webengine (6.8.0-0deepin45) unstable; urgency=medium
 
   * Add 38 CVE security patches (PMS: TASK-399209).
