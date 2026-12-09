@@ -77,3 +77,13 @@ CVE-2026-113192_memory-corruption-in-v8.patch
 CVE-2026-113317_memory-corruption-in-accessibility.patch
 CVE-2026-102321_type-confusion-in-v8.patch
 CVE-2026-113095_out-of-bounds-read-in-focus.patch
+CVE-2026-106255_race-condition-in-v8.patch
+CVE-2026-113271_use-after-free-in-accessibility.patch
+CVE-2026-102318_out-of-bounds-read-in-webgl.patch
+CVE-2026-113242_memory-corruption-in-angle.patch
+CVE-2026-113163_use-after-free-in-webgl.patch
+CVE-2026-112993_inappropriate-implementation-in-editing.patch
+CVE-2026-113119_use-after-free-in-network.patch
+CVE-2026-113181_use-after-free-in-navigation.patch
+CVE-2026-113324_use-after-free-in-gpu.patch
+CVE-2026-113315_memory-corruption-in-angle.patch
