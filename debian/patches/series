@@ -77,3 +77,7 @@ CVE-2026-113192_memory-corruption-in-v8.patch
 CVE-2026-113317_memory-corruption-in-accessibility.patch
 CVE-2026-102321_type-confusion-in-v8.patch
 CVE-2026-113095_out-of-bounds-read-in-focus.patch
+CVE-2026-102303_uninitialized-resource-in-gpu.patch
+CVE-2026-102319_inappropriate-implementation-in-gpu.patch
+CVE-2026-102320_missing-authorization-in-cors.patch
+CVE-2026-102330_incorrect-authorization-in-site-isolation.patch
