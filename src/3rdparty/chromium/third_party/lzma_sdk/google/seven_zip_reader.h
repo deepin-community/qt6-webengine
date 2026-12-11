@@ -7,6 +7,7 @@
 
 #include <stddef.h>
 #include <stdint.h>
+
 #include <memory>
 
 #include "base/containers/span.h"
@@ -35,20 +36,18 @@ struct EntryInfo {
   bool is_encrypted;
 };
 
-// These values are persisted to logs. Entries should not be renumbered and
-// numeric values should never be reused.
 enum class Result {
-  kUnknownError = 0,
-  kSuccess = 1,
-  kFailedToAllocate = 2,
-  kBadCrc = 3,
-  kMemoryMappingFailed = 4,
-  kMalformedArchive = 5,
-  kIoError = 6,
-  kDiskFull = 7,
-  kNoFilename = 8,
-  kUnsupported = 9,
-  kMaxValue = kUnsupported,
+  kUnknownError,
+  kSuccess,
+  kFailedToAllocate,
+  kBadCrc,
+  kMemoryMappingFailed,
+  kMalformedArchive,
+  kIoError,
+  kDiskFull,
+  kNoFilename,
+  kUnsupported,
+  kEncryptedHeaders,
 };
 
 class Delegate {
@@ -91,6 +90,14 @@ class SevenZipReader {
   // which case this function will return nullptr and notify the delegate.
   static std::unique_ptr<SevenZipReader> Create(base::File seven_zip_file,
                                                 Delegate& delegate);
+
+  // Create a `SevenZipReader` with the given in-memory buffer and delegate.
+  // `seven_zip_buffer` and `delegate` must outlive this object. Initialization
+  // of a `SevenZipReader` can fail, in which case this function will return
+  // nullptr and notify the delegate.
+  static std::unique_ptr<SevenZipReader> Create(
+      base::span<const uint8_t> seven_zip_buffer,
+      Delegate& delegate);
 
   ~SevenZipReader();
 
