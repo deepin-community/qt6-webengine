@@ -77,3 +77,8 @@ CVE-2026-113192_memory-corruption-in-v8.patch
 CVE-2026-113317_memory-corruption-in-accessibility.patch
 CVE-2026-102321_type-confusion-in-v8.patch
 CVE-2026-113095_out-of-bounds-read-in-focus.patch
+CVE-2026-103621_integer-overflow-in-compositing.patch
+CVE-2026-106245_uninitialized-resource-in-angle.patch
+CVE-2026-106293_type-confusion-in-angle.patch
+CVE-2026-113044_use-after-free-in-v8.patch
+CVE-2026-113097_use-after-free-in-file-system-access.patch
