@@ -1,3 +1,9 @@
+qt6-webengine (6.140.0+dfsg-0deepin3) unstable; urgency=medium
+
+  * Bump version to 6.140.0+dfsg-0deepin3
+
+ -- pengfeixx <63588879+pengfeixx@users.noreply.github.com>  Tue, 15 Dec 2026 11:19:34 +0800
+
 qt6-webengine (6.140.0+dfsg-0deepin2) unstable; urgency=medium
 
   * Team upload.
