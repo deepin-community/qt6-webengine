@@ -77,3 +77,4 @@ CVE-2026-113192_memory-corruption-in-v8.patch
 CVE-2026-113317_memory-corruption-in-accessibility.patch
 CVE-2026-102321_type-confusion-in-v8.patch
 CVE-2026-113095_out-of-bounds-read-in-focus.patch
+CVE-2026-124750.patch

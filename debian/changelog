@@ -1,3 +1,14 @@
+qt6-webengine (6.8.0-0deepin46) unstable; urgency=medium
+
+  * fix(cve): CVE-2026-124750 (medium) - Block a handful of intermediate
+    certificates   Upstream: https://boringssl-
+    review.googlesource.com/c/boringssl/+/104388,https://chromium-
+    review.googlesource.com/c/chromium/src/+/8618876,https://chromium-
+    review.googlesource.com/c/chromium/src/+/7858838,https://chromium-
+    review.googlesource.com/c/chromium/src/+/8619055
+
+ -- deepin-ci-robot <packages@deepin.org>  Tue, 15 Dec 2026 13:01:56 +0800
+
 qt6-webengine (6.8.0-0deepin45) unstable; urgency=medium
 
   * Add 38 CVE security patches (PMS: TASK-399209).
